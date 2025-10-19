@@ -19,15 +19,22 @@ a{
     text-decoration: none;
 }
 
-nav{
-    width: 100%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    background-color: #ffffff;
-    z-index: 99;
+.logo {
+    display: flex;
+    flex-direction: row;
 }
 
-.nav_content{
-    max-width: var(--max-width);
+.nav_content ul {
+    gap: auto;
+}
+
+.nav_content ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.image img {
+    width: 500px;
+    /* height: 500px; */
 }
